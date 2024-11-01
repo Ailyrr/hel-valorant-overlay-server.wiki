@@ -5,14 +5,14 @@ All endpoints used on the backend API that serves the webpages (resp. Overlays) 
 > **Public API Endpoints**
 > 
 > **Player Reserved Endpoints**
-> /register_external_user
-> /clear_external_user
-> /update_player_state
+> [/register_external_user](register_external_user)\
+> /clear_external_user\
+> /update_player_state\
 
 > **Admin Reserved Endpoints**
-> /set_map_picks
-> /admin
-> /auth
-> /authenticate
-> /deauthenticate
-> /regenerate_user_tokens
+> /set_map_picks\
+> /admin\
+> /auth\
+> /authenticate\
+> /deauthenticate\
+> /regenerate_user_tokens\
