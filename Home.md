@@ -3,7 +3,7 @@ This is where you'll find all the documentation for the _HelValorant Overlay_ sy
 
 ### Index
 
-1. API Endpoints
+1. [API Endpoints](endpoints)
 2. Available Overlays
 3. External Client App
 4. Usage of the Overwolf API
